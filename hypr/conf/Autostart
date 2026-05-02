@@ -1,0 +1,20 @@
+# ─────────────────────────────────────────────────────────────
+#  autostart.conf
+#  Todo lo que arranca con Hyprland va aquí.
+#  Regla: exec-once = demonio/servicio, exec = cosa que se reinicia con reload
+# ─────────────────────────────────────────────────────────────
+
+# Portapapeles
+exec-once = wl-paste --type text --watch cliphist store
+exec-once = wl-paste --type image --watch cliphist store
+
+# Bar y wallpaper
+exec-once = waybar
+exec-once = hyprpaper
+
+# Notificaciones (descomenta el que instales)
+# exec-once = dunst
+# exec-once = mako
+
+# Idle / lockscreen
+# exec-once = hypridle

@@ -1,0 +1,29 @@
+ /* ---- 💫 https://github.com/JaKooLit 💫 ---- */  
+ /* wallust template - colors-rofi */
+
+/* ---- 💫 https://github.com/JaKooLit 💫 ---- */
+/* Gruvbox Dark colorway for rofi */
+* {
+active-background: #d79921;
+active-foreground: #1d2021;
+normal-background: #1d2021;
+normal-foreground: #ebdbb2;
+urgent-background: #cc241d;
+urgent-foreground: #fbf1c7;
+alternate-active-background: #b57614;
+alternate-active-foreground: #1d2021;
+alternate-normal-background: #282828;
+alternate-normal-foreground: #ebdbb2;
+alternate-urgent-background: #282828;
+alternate-urgent-foreground: #ebdbb2;
+selected-active-background: #fabd2f;
+selected-active-foreground: #1d2021;
+selected-normal-background: #458588;
+selected-normal-foreground: #1d2021;
+selected-urgent-background: #fb4934;
+selected-urgent-foreground: #1d2021;
+background-color: #1d2021;
+background: rgba(29,32,33,0.85);
+foreground: #ebdbb2;
+border-color: #928374;
+}

@@ -1,0 +1,30 @@
+# ─────────────────────────────────────────────────────────────
+#  input.conf
+#  Teclado, mouse, touchpad, dispositivos específicos.
+# ─────────────────────────────────────────────────────────────
+
+input {
+    kb_layout  = latam
+    follow_mouse = 1
+    sensitivity  = 0
+
+    touchpad {
+        natural_scroll    = false
+        tap-to-click      = true
+        drag_lock         = true
+        disable_while_typing = true
+    }
+}
+
+# gestures van como keyword suelto desde que removieron el bloque gestures {}
+# sintaxis: gesture = dedos, dirección, acción
+gesture = 3, horizontal, workspace
+
+device {
+    name        = epic-mouse-v1
+    sensitivity = -0.5
+}
+
+env = XCURSOR_SIZE,    24
+env = HYPRCURSOR_SIZE, 24
+# env = XCURSOR_THEME, Bibata-Modern-Classic   # descomenta y cambia al cursor que uses
